@@ -39,3 +39,33 @@ print(x + y)
 x = 5
 y = "Ram"
 print(x, y)
+
+
+x = "beautiful"
+
+def myfunc():
+  x = "cute"
+  print("She is " + x)
+
+myfunc()
+
+print("She is " + x)
+
+def myfunct():
+  global m
+  m = "disciplined"
+
+myfunct()
+
+print("She is ", m)
+
+
+x = "beautiful"
+
+def myfunc():
+  global x 
+  x = "cute"
+  
+
+myfunc()
+print("She is " + x)
