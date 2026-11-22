@@ -47,3 +47,13 @@ if "good" in text:
     print("yeah, 'good' is present")
 if "happy" not in text:
     print("No, 'happy' is not present")
+
+#format 
+print("Mohammad has {} apples".format(27))
+
+animal = "dog"
+action = "bite"
+print("Does your {} {} ?".format(animal,action))
+
+ram_string = "Ram loves {} and {}"
+print(ram_string.format("Mathematics", "Psychology"))
