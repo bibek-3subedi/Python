@@ -54,3 +54,41 @@ eclipse_dates = ['June 21, 2001', 'December 4, 2002', 'November 23, 2003',
                  
 # TODO: Modify this line so it prints the last three elements of the list
 print(eclipse_dates[-3:])
+
+#methods
+list = [1,9,8,34,5]
+print(len(list))
+
+print(max(list))
+
+print(min(list))
+
+print(sorted(list))
+
+mylist = ["Banana","Apple","Pineapple"]
+print(len(mylist))
+
+print(max(mylist))
+
+print(min(mylist))
+
+print(sorted(mylist))
+
+#Join
+
+new_str = "\n".join(["apple","mango","banana"])
+print(new_str)
+
+name = "-".join(["Bibek", "Subedi"])
+print(name)
+
+names = ["Carol", "Albert", "Ben", "Donna"]
+print(" & ".join(sorted(names)))
+
+# name = "-".join(["Bibek",45]) only str instance supported
+
+#append method :  adds an element to the end of a list.
+letters = ['a','b','c','d','e']
+letters.append('f')
+print(letters)
+
