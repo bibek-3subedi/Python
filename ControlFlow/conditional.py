@@ -11,7 +11,7 @@ b = 45
 if b > a:
      print("b is greater than a")
 
-semester = int(input("Enter which semester you are in:\n"))
+semester = 5 #int(input("Enter which semester you are in:\n"))
 if semester == 5:
      print("Go to 4th floor")
 elif semester == 3:
@@ -119,4 +119,57 @@ elif state == "NY":
     total_cost = purchase_amount*(1+tax_amount)
     result = "Since you're from {}, your total cost is {}.".format(state, total_cost)
 
+print(result)
+
+#Boolean Expressions for conditions
+weight = 55
+height =1.64
+if 18.5 <= weight / height**2 < 25:
+    print("BMI is considered 'normal'")
+
+
+its_raining = True
+its_sunny = True
+if its_raining == True and its_sunny == True:
+    print("Can you see the rainbow")
+
+
+is_cold = True
+if is_cold:
+    print("The weather is cold!")
+
+
+#errors as it's 0 , it's considered false and if error more than 0 , it's considered true.
+errors = 1
+if errors:
+    print("You have {} errors to fix!".format(errors))
+else:
+    print("No errors to fix!")
+
+
+#Practice Questions
+points = 174  # use this as input for your submission
+
+# establish the default prize value to None
+
+prize = None
+# use the points value to assign prizes to the correct prize names
+prizes = ["wooden rabbit",None,"wafer-thin mint","penguin"]
+
+
+# use the truth value of prize to assign result to the correct prize
+
+if (points <= 50):
+    prize = prizes[0]
+elif (points <= 150):
+    prize =prizes[1]
+elif (points <= 180):
+    prize =prizes[2]
+else:
+    prize = prizes[3]
+    
+if prize:
+    result = "Congratulations! You won a {}!".format(prize)
+else:
+    result = "Oh dear, no prize this time."
 print(result)
