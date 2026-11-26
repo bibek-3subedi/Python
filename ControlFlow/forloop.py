@@ -186,3 +186,14 @@ for stuffs,count in basket_items.items():
         not_fruit_count = not_fruit_count + count
 
 print(fruit_count, not_fruit_count)
+
+
+
+num_list = [422, 136, 524, 85, 96, 719, 85, 92, 10, 17, 312, 542, 87, 23, 86, 191, 116, 35, 173, 45, 149, 59, 84, 69, 113, 166]
+count = 0
+sum = 0
+for num in num_list:
+    if( num % 2 != 0 and count <5):
+        sum += num
+        count = count + 1
+print(sum)
