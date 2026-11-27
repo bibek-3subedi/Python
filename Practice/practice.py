@@ -21,3 +21,21 @@ for year, winnerlist in winners.items():
             win_count_dict[winner] += 1
 
 print("win_count_dict = {}".format(win_count_dict))
+
+
+print("\n\n")
+
+#Provide a list with the name(s) of the director(s) with the most Oscar wins.
+
+highest_count = 0
+most_win_director = []
+
+for key, value in win_count_dict.items():
+    if value > highest_count:
+        highest_count = value
+        most_win_director.clear()
+        most_win_director.append(key)
+    elif value == highest_count:
+        most_win_director.append(key)
+
+print("most_win_director = {}".format(most_win_director))
