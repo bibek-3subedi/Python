@@ -22,8 +22,8 @@ def party_planner(cookies, people):
     try :
         num_each = cookies // people
         leftovers = cookies % people
-    except ZeroDivisionError:
-        print("Invalid Input, shouldn't be zero")
+    except ZeroDivisionError as e:
+        print("Invalid Input, shouldn't be zero:",e)
 
     return(num_each, leftovers)
 
@@ -40,3 +40,5 @@ while lets_party == 'y':
         print(message.format(people, cookies_each, leftovers))
 
     lets_party = input("\nWould you like to party more? (y or n) ")
+
+
