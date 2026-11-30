@@ -95,3 +95,17 @@ print(x)
 .string returns the string passed into the function
 .group() returns the part of the string where there was a match
 '''
+
+
+'''Instructions
+Inside the editor, complete the following steps:
+Import the re module
+Create a variable txt with the value "The rain in Spain"
+Search for "Spain" in txt and store the result in x
+Print the position (span) of the match'''
+
+
+import re
+txt = "The rain in Spain"
+x = re.search("Spain",txt)
+print(x.span())
